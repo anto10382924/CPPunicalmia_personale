@@ -1,5 +1,3 @@
-#ifndef CODA_H
-#define CODA_H
 #include <list>
 #include <iostream>
 
@@ -21,9 +19,7 @@ class Queue:protected list<T> //usi ereditarietà privata siccome non ti servono
         void pop(){list<T>::pop_front();}   //non c'è manco bisogno di implementare questi due metodi se non per il nome (all'utente non frega nulla siccome siamo nella coda quindi è ovvio che inserisci alla fine e rimuovi all'inizio)
 };
 
-#endif
-
-/*template<typename T>
+template<typename T>
 class PriorityQueue: public Queue<T> //eredito la classe che ereditava pretected e quindi posso usare TUTTO di list<T>
 {
     public:
@@ -38,7 +34,7 @@ class PriorityQueue: public Queue<T> //eredito la classe che ereditava pretected
 
 int main()
 {
-    Queue <int> q;
+    /*Queue <int> q;
     q.push(3);
     q.push(5);
     q.push(7);
@@ -51,6 +47,6 @@ int main()
     PT.Queue<int>::push(3);
     PT.Queue<int>::push(4);
     PT.Queue<int>::push(5);
-    PT.push(3);
+    PT.push(3);*/
     return 0;
-}*/
+}
