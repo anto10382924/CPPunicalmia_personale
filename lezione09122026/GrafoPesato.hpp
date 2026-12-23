@@ -2,7 +2,7 @@
 #define GRAFO_PESATO
 
 #include <vector>
-#include "grafo.hpp"
+#include "Grafo.hpp"
 
 using Weights = std::vector<int>;
 
